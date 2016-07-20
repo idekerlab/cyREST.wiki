@@ -1,3 +1,5 @@
+# [This page is no longer in use.  Please visit new web site](https://github.com/cytoscape/cyREST/wiki)
+
 ![](http://cl.ly/XohP/logo300.png)
 
 # cyREST: RESTful API for Cytoscape
