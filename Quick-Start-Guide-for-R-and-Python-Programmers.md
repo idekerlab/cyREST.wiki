@@ -2,7 +2,7 @@
 
 ### What you need to start using cyREST
 
-* Java **8** (__REQUIRED!__  Does NOT wirk with Java 7/6)
+* Java **8** (__REQUIRED!__  Does NOT work with Java 7/6)
 * Cytoscape 3.2.1+
 * cyREST ([Installation Guide](Installation-Guide#from-app-manager))
 
